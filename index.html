@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>.saad — ai-first product &amp; gtm</title>
+<link rel="stylesheet" href="ds/styles.css">
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; -webkit-font-smoothing: antialiased; }
+  a { color: var(--sk-link); text-decoration: none; }
+  a:hover { color: var(--sk-link-hover); text-decoration: underline; }
+  div, figure, article, section, ul, p, h1, h2 { min-width: 0; }
+  img, video { max-width: 100%; }
+  @keyframes sk-marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @keyframes sk-photoscroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @keyframes sk-blink { 0%, 60% { opacity: 1; } 61%, 100% { opacity: 0.15; } }
+  @keyframes sk-drift { from { transform: translateY(0); } to { transform: translateY(-10px); } }
+</style>
+<style>
+[data-h="h1"]:hover{color: var(--sk-link-hover) !important}
+[data-h="h2"]:hover{color: var(--sk-link-hover) !important}
+[data-h="h3"]:hover{color: var(--sk-link-hover) !important}
+[data-h="h4"]:hover{color: var(--sk-link-hover) !important}
+[data-h="h5"]:hover{color: var(--sk-link-hover) !important}
+[data-h="h6"]:hover{background: var(--sk-hover) !important; transform: translateY(-6px) !important; box-shadow: var(--shadow-md) !important}
+[data-h="h7"]:hover{background: var(--sk-hover) !important; transform: translateY(-6px) !important; box-shadow: var(--shadow-md) !important}
+[data-h="h8"]:hover{background: var(--sk-hover) !important; transform: translateY(-6px) !important; box-shadow: var(--shadow-md) !important}
+[data-h="h9"]:hover{transform: translateY(-5px) !important; box-shadow: var(--shadow-md) !important; background: var(--sk-hover) !important}
+[data-h="h10"]:hover{transform: translateY(-5px) !important; box-shadow: var(--shadow-md) !important; background: var(--sk-hover) !important}
+[data-h="h11"]:hover{transform: translateY(-5px) !important; box-shadow: var(--shadow-md) !important; background: var(--sk-hover) !important}
+[data-h="h12"]:hover{background: var(--sk-hover) !important; transform: translateY(-5px) !important; box-shadow: var(--shadow-md) !important}
+[data-h="h13"]:hover{background: var(--sk-hover) !important; transform: translateY(-5px) !important; box-shadow: var(--shadow-md) !important}
+[data-h="h14"]:hover{background: var(--sk-hover) !important; transform: translateY(-5px) !important; box-shadow: var(--shadow-md) !important}
+[data-h="h15"]:hover{background: var(--sk-hover) !important}
+[data-h="h16"]:hover{background: var(--sk-hover) !important}
+[data-h="h17"]:hover{background: var(--sk-hover) !important; transform: translateY(-6px) !important; box-shadow: var(--shadow-md) !important}
+[data-h="h18"]:hover{background: var(--sk-hover) !important; transform: translateY(-6px) !important; box-shadow: var(--shadow-md) !important}
+[data-h="h19"]:hover{background: var(--sk-hover) !important; transform: translateY(-6px) !important; box-shadow: var(--shadow-md) !important}
+[data-h="h20"]:hover{background: var(--sk-hover) !important; transform: translateY(-6px) !important; box-shadow: var(--shadow-md) !important}
+[data-h="h21"]:hover{animation-play-state: paused !important}
+[data-h="h22"]:hover{transform: translateY(-6px) !important}
+[data-h="h23"]:hover{transform: translateY(-6px) !important}
+[data-h="h24"]:hover{transform: translateY(-6px) !important}
+[data-h="h25"]:hover{transform: translateY(-6px) !important}
+[data-h="h26"]:hover{transform: translateY(-6px) !important}
+[data-h="h27"]:hover{transform: translateY(-6px) !important}
+[data-h="h28"]:hover{transform: translateY(-6px) !important}
+[data-h="h29"]:hover{transform: translateY(-6px) !important}
+[data-h="h30"]:hover{transform: translateY(-6px) !important}
+[data-h="h31"]:hover{transform: translateY(-6px) !important}
+[data-h="h32"]:hover{transform: translateY(-6px) !important}
+[data-h="h33"]:hover{transform: translateY(-6px) !important}
+[data-h="h34"]:hover{transform: translateY(-6px) !important}
+[data-h="h35"]:hover{transform: translateY(-6px) !important}
+[data-h="h36"]:hover{animation-play-state: paused !important}
+[data-h="h37"]:hover{transform: translateY(-6px) !important}
+[data-h="h38"]:hover{transform: translateY(-6px) !important}
+[data-h="h39"]:hover{transform: translateY(-6px) !important}
+[data-h="h40"]:hover{transform: translateY(-6px) !important}
+[data-h="h41"]:hover{transform: translateY(-6px) !important}
+[data-h="h42"]:hover{transform: translateY(-6px) !important}
+[data-h="h43"]:hover{transform: translateY(-6px) !important}
+[data-h="h44"]:hover{transform: translateY(-6px) !important}
+[data-h="h45"]:hover{transform: translateY(-6px) !important}
+[data-h="h46"]:hover{transform: translateY(-6px) !important}
+[data-h="h47"]:hover{transform: translateY(-6px) !important}
+[data-h="h48"]:hover{transform: translateY(-6px) !important}
+[data-h="h49"]:hover{transform: translateY(-6px) !important}
+[data-h="h50"]:hover{transform: translateY(-6px) !important}
+
+/* anchor targets clear the sticky nav */
+[id]{scroll-margin-top:80px}
+
+/* carousel dots: 7px visual, 44px hit area (padding is transparent) */
+[data-carousel-dots] button{background-clip:content-box!important;box-sizing:content-box!important;padding:18px!important;margin:-14px!important}
+
+@media (max-width:720px){
+  [id]{scroll-margin-top:64px}
+  /* nav: one compact row instead of a 170px-tall wrapped block */
+  nav.nav{flex-wrap:nowrap!important;gap:10px!important;padding:6px 14px!important}
+  nav.nav>div{flex:1 1 auto;min-width:0;flex-wrap:nowrap!important;overflow-x:auto;
+    gap:0 18px!important;scrollbar-width:none;-ms-overflow-style:none;
+    /* NOT flex-end: on an overflowing scroll container it strands the
+       leading items past the start edge, where they can't be reached. */
+    -webkit-overflow-scrolling:touch;justify-content:flex-start!important}
+  nav.nav>div::-webkit-scrollbar{display:none}
+  nav.nav>div>a:not(.btn){flex:none;padding:14px 0}          /* >=44px tap height */
+  nav.nav>div>.btn{flex:none}
+  nav.nav>div>.btn-primary{display:none!important}           /* #contact is in the strip */
+  /* the clarity column sticks under the shorter mobile nav */
+  [style*="top: 96px"]{top:70px!important}
+}
+@media (max-width:480px){
+  nav.nav>div{gap:0 15px!important}
+}
+
+/* touch targets: comfortable minimum on any coarse pointer */
+@media (pointer:coarse){
+  .btn{min-height:44px}
+  a[href^="tel:"],a[href^="mailto:"]{display:inline-block;padding:4px 0}
+}
+
+</style>
+</head>
+<body>
+<div data-theme="dark" data-sk-root style="background: var(--color-bg); color: var(--color-text); font-family: var(--font-body); overflow-x: hidden; transition: background 0.4s ease, color 0.4s ease;">
+
+  <nav class="nav" data-screen-label="Nav" style="position: sticky; top: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; padding: 12px clamp(20px, 4vw, 40px); background: color-mix(in srgb, var(--color-bg) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--color-divider);">
+    <a href="#top" style="font-family: var(--font-heading); font-size: 22px; letter-spacing: -0.02em; color: var(--color-text); text-decoration: none;">.saad</a>
+    <div style="display: flex; align-items: center; flex-wrap: wrap; gap: 10px 22px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;">
+      <a href="#work" style="color: var(--sk-soft);" data-h="h1">work</a>
+      <a href="#clarity" style="color: var(--sk-soft);" data-h="h2">clarity</a>
+      <a href="#debate" style="color: var(--sk-soft);" data-h="h3">debate</a>
+      <a href="#pr" style="color: var(--sk-soft);" data-h="h4">public relations</a>
+      <a href="#contact" style="color: var(--sk-soft);" data-h="h5">contact</a>
+      <button type="button" data-theme-toggle class="btn btn-secondary" style="border-radius: 999px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; padding: 9px 14px; white-space: nowrap; flex: none;">light</button>
+      <a href="https://www.linkedin.com/in/saad267/" target="_blank" rel="noopener" class="btn btn-primary" style="border-radius: 999px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; padding: 9px 16px; white-space: nowrap; flex: none;">get in touch</a>
+    </div>
+  </nav>
+
+  <header id="top" data-screen-label="Hero" style="max-width: 1220px; margin: 0 auto; padding: 84px clamp(20px, 4vw, 40px) 56px;">
+    <div data-reveal style="text-align: center; font-size: 17px; color: var(--sk-soft); margin-bottom: 14px;">hey, i'm saad</div>
+
+    <div style="text-align: center;">
+      <h1 data-reveal style="position: relative; z-index: 1; font-size: clamp(46px, 11.5vw, 152px); line-height: 0.84; letter-spacing: -0.045em; margin: 0; text-transform: lowercase;">ai-first<br>product &amp; gtm<span style="color: var(--color-accent);">.</span></h1>
+      <img data-reveal src="assets/cover-cutout.png" alt="Saad Khwaja" style="position: relative; z-index: 2; display: block; width: min(74%, 470px); height: auto; margin: clamp(-150px, -10vw, -46px) auto 0;">
+    </div>
+
+    <div data-reveal style="font-family: var(--font-heading); font-size: clamp(21px, 3vw, 30px); line-height: 1.2; color: var(--sk-kicker); text-align: center; margin: 26px 0 0; min-height: 34px;">with focus on <span data-cycle style="border-bottom: 1px solid var(--color-accent); padding-bottom: 2px; transition: opacity 0.28s ease;">ai products</span></div>
+    <p data-reveal style="font-size: 18px; line-height: 1.55; max-width: 64ch; color: var(--sk-body); margin: 22px auto 0; text-align: center;">i run go-to-market for 25+ clients at RocketSDR, a YC-backed outbound company, and built the ai dashboard that runs the whole book from one screen. before that i was public relations secretary at IIIT Nagpur, and i have spent six years arguing for a living on debate stages.</p>
+    <div data-reveal style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin-top: 30px;">
+      <a href="#clarity" class="btn btn-primary" style="border-radius: 999px; white-space: nowrap; flex: none;">see what i built</a>
+      <a href="#debate" class="btn btn-secondary" style="border-radius: 999px; white-space: nowrap; flex: none;">the debate corner</a>
+    </div>
+
+    <div data-reveal style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; margin-top: 76px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 165px), 1fr));">
+      <div style="padding: 22px 24px; border-right: 1px solid var(--color-divider);">
+        <div style="font-family: var(--font-heading); font-size: 46px; line-height: 1; letter-spacing: -0.03em;"><span data-count="25">25</span>+</div>
+        <div style="font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sk-muted); margin-top: 8px;">client gtm book</div>
+      </div>
+      <div style="padding: 22px 24px; border-right: 1px solid var(--color-divider);">
+        <div style="font-family: var(--font-heading); font-size: 46px; line-height: 1; letter-spacing: -0.03em;"><span data-count="100">100</span>+</div>
+        <div style="font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sk-muted); margin-top: 8px;">high-intent replies to each client</div>
+      </div>
+      <div style="padding: 22px 24px; border-right: 1px solid var(--color-divider);">
+        <div style="font-family: var(--font-heading); font-size: 46px; line-height: 1; letter-spacing: -0.03em;">₹<span data-count="60">60</span>L+</div>
+        <div style="font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sk-muted); margin-top: 8px;">sponsorships closed</div>
+      </div>
+      <div style="padding: 22px 24px;">
+        <div style="font-family: var(--font-heading); font-size: 46px; line-height: 1; letter-spacing: -0.03em;"><span data-count="33">33</span></div>
+        <div style="font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sk-muted); margin-top: 8px;">countries reached</div>
+      </div>
+    </div>
+  </header>
+
+  <div data-screen-label="Marquee" style="margin: 40px clamp(14px, 3vw, 28px) 0; background: var(--sk-field-bg); color: var(--color-neutral-100); overflow: hidden; padding: 16px 0; border-radius: 999px;">
+    <div style="display: flex; width: max-content; animation: sk-marquee 34s linear infinite; font-family: var(--font-heading); font-size: 22px; letter-spacing: 0.02em; text-transform: lowercase; white-space: nowrap;">
+      <span style="padding-right: 28px;">go-to-market</span><span style="padding-right: 28px; color: var(--color-accent-400);">✦</span><span style="padding-right: 28px;">product</span><span style="padding-right: 28px; color: var(--color-accent-400);">✦</span><span style="padding-right: 28px;">public relations</span><span style="padding-right: 28px; color: var(--color-accent-400);">✦</span><span style="padding-right: 28px;">debate</span><span style="padding-right: 28px; color: var(--color-accent-400);">✦</span><span style="padding-right: 28px;">sponsorships</span><span style="padding-right: 28px; color: var(--color-accent-400);">✦</span><span style="padding-right: 28px;">ai tooling</span><span style="padding-right: 28px; color: var(--color-accent-400);">✦</span><span style="padding-right: 28px;">outbound</span><span style="padding-right: 28px; color: var(--color-accent-400);">✦</span>
+      <span style="padding-right: 28px;">go-to-market</span><span style="padding-right: 28px; color: var(--color-accent-400);">✦</span><span style="padding-right: 28px;">product</span><span style="padding-right: 28px; color: var(--color-accent-400);">✦</span><span style="padding-right: 28px;">public relations</span><span style="padding-right: 28px; color: var(--color-accent-400);">✦</span><span style="padding-right: 28px;">debate</span><span style="padding-right: 28px; color: var(--color-accent-400);">✦</span><span style="padding-right: 28px;">sponsorships</span><span style="padding-right: 28px; color: var(--color-accent-400);">✦</span><span style="padding-right: 28px;">ai tooling</span><span style="padding-right: 28px; color: var(--color-accent-400);">✦</span><span style="padding-right: 28px;">outbound</span><span style="padding-right: 28px; color: var(--color-accent-400);">✦</span>
+    </div>
+  </div>
+
+  <section id="work" data-screen-label="Work" style="max-width: 1220px; margin: 0 auto; padding: 96px clamp(20px, 4vw, 40px) 0;">
+    <div data-reveal style="display: flex; align-items: baseline; gap: 16px; margin-bottom: 44px;">
+      <h6 style="margin: 0; color: var(--sk-kicker);">.work</h6>
+      <div style="flex: 1; height: 1px; background: var(--color-divider);"></div>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 56px; align-items: start;">
+      <div style="display: flex; flex-direction: column; gap: 18px;">
+        <article data-reveal style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; padding: 30px 32px; transition: background 0.35s ease, transform 0.35s cubic-bezier(.2,.7,.2,1), box-shadow 0.35s ease;" data-h="h6">
+          <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 6px;">
+            <h3 style="margin: 0; text-transform: lowercase;">RocketSDR</h3>
+            <span class="tag tag-accent" style="border-radius: 999px; white-space: nowrap; flex: none;">current</span>
+          </div>
+          <div style="font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sk-muted); margin-bottom: 16px;">gtm + product intern · yc-backed</div>
+          <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 9px; font-size: 15.5px; color: var(--sk-body);">
+            <li>own go-to-market across a book of 25+ clients — positioning, icp definition, messaging and campaign strategy.</li>
+            <li>deliver 100+ high-intent replies to each client every week.</li>
+            <li>built clarity, the internal ai dashboard the whole book is now run from.</li>
+          </ul>
+        </article>
+
+        <article data-reveal style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; padding: 30px 32px; transition: background 0.35s ease, transform 0.35s cubic-bezier(.2,.7,.2,1), box-shadow 0.35s ease;" data-h="h7">
+          <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 6px;">
+            <h3 style="margin: 0; text-transform: lowercase;">Merlin AI</h3>
+            <span class="tag tag-outline" style="border-radius: 999px; white-space: nowrap; flex: none;">past</span>
+          </div>
+          <div style="font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sk-muted); margin-bottom: 16px;">marketing intern</div>
+          <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 9px; font-size: 15.5px; color: var(--sk-body);">
+            <li>built the marketing strategy for x (twitter) and reddit — channel positioning, content angles and community-native distribution.</li>
+          </ul>
+        </article>
+
+        <article data-reveal style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; padding: 30px 32px; transition: background 0.35s ease, transform 0.35s cubic-bezier(.2,.7,.2,1), box-shadow 0.35s ease;" data-h="h8">
+          <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 6px;">
+            <h3 style="margin: 0; text-transform: lowercase;">IIIT Nagpur</h3>
+            <span class="tag tag-outline" style="border-radius: 999px; white-space: nowrap; flex: none;">2024 — 25</span>
+          </div>
+          <div style="font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sk-muted); margin-bottom: 16px;">public relations secretary</div>
+          <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 9px; font-size: 15.5px; color: var(--sk-body);">
+            <li>ran public relations for the institute — press and brand voice, sponsorships, marketing, speakers and social.</li>
+            <li>full write-up in <a href="#pr">.public relations</a>.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 18px;">
+        <figure data-reveal style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; margin: 0;">
+          <img src="assets/hero-podium.jpg" alt="Saad speaking at a debate podium" style="width: 100%; height: auto; display: block;">
+        </figure>
+        <figure data-reveal style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; margin: 0;">
+          <img src="assets/mun-seated.jpg" alt="Saad Khwaja in session at a conference" style="width: 100%; height: auto; display: block;">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="clarity" data-screen-label="Clarity" style="max-width: 1220px; margin: 0 auto; padding: 108px clamp(20px, 4vw, 40px) 0;">
+    <div data-reveal style="display: flex; align-items: baseline; gap: 16px; margin-bottom: 44px;">
+      <h6 style="margin: 0; color: var(--sk-kicker);">.hero project</h6>
+      <div style="flex: 1; height: 1px; background: var(--color-divider);"></div>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 56px; align-items: start;">
+      <div>
+        <h2 data-reveal style="font-size: 52px; letter-spacing: -0.03em; margin: 0 0 6px; text-transform: lowercase;">clarity</h2>
+        <div data-reveal style="font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sk-kicker); margin-bottom: 22px;">unasked-for · scoped, designed and shipped solo</div>
+        <p data-reveal style="font-size: 17px; line-height: 1.55; color: var(--sk-body);">nobody asked for this. i was handed account management and told to figure it out. managing 25+ outbound accounts by hand means living in spreadsheets and half-remembered meetings, so i built the thing that would fix it — scoped it, designed it, shipped it, and now the whole book runs on it.</p>
+        <p data-reveal style="font-size: 17px; line-height: 1.55; color: var(--sk-body);">clarity replaces the spreadsheets with one screen: who has been met this week, what is outstanding, live send and engagement activity pulled from each client's account, the day's task list, and an ai read on the whole book.</p>
+        <p data-reveal style="font-size: 17px; line-height: 1.55; color: var(--sk-body);">the design rule is the part i am proudest of. <strong>every number is computed, never generated.</strong> usage, trends, churn score and health all come out of plain arithmetic over a daily kpi log. the model is only ever asked for judgement and wording on top — which is why the report can show its own working, and why a statistic in it cannot be hallucinated.</p>
+
+        <div data-reveal style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 148px), 1fr)); gap: 12px; margin-top: 30px;">
+          <div style="border: 1px solid var(--color-divider); border-radius: 20px; padding: 20px; background: color-mix(in srgb, var(--color-text) 4%, transparent); transition: transform 0.35s cubic-bezier(.2,.7,.2,1), box-shadow 0.35s ease, background 0.35s ease;" data-h="h9">
+            <div style="font-family: var(--font-heading); font-size: 38px; line-height: 1; letter-spacing: -0.025em;">4</div>
+            <div style="font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sk-muted); margin-top: 10px;">surfaces</div>
+          </div>
+          <div style="border: 1px solid var(--color-divider); border-radius: 20px; padding: 20px; background: color-mix(in srgb, var(--color-text) 4%, transparent); transition: transform 0.35s cubic-bezier(.2,.7,.2,1), box-shadow 0.35s ease, background 0.35s ease;" data-h="h10">
+            <div style="font-family: var(--font-heading); font-size: 38px; line-height: 1; letter-spacing: -0.025em;">daily</div>
+            <div style="font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sk-muted); margin-top: 10px;">kpi snapshot, automated</div>
+          </div>
+          <div style="border: 1px solid var(--color-divider); border-radius: 20px; padding: 20px; background: color-mix(in srgb, var(--color-text) 4%, transparent); transition: transform 0.35s cubic-bezier(.2,.7,.2,1), box-shadow 0.35s ease, background 0.35s ease;" data-h="h11">
+            <div style="font-family: var(--font-heading); font-size: 38px; line-height: 1; letter-spacing: -0.025em;">5</div>
+            <div style="font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sk-muted); margin-top: 10px;">model providers, with failover</div>
+          </div>
+        </div>
+
+        <div data-reveal style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px;">
+          <span class="tag tag-outline" style="border-radius: 999px; white-space: nowrap; flex: none;">client grid</span>
+          <span class="tag tag-outline" style="border-radius: 999px; white-space: nowrap; flex: none;">daily task list</span>
+          <span class="tag tag-outline" style="border-radius: 999px; white-space: nowrap; flex: none;">churn scoring</span>
+          <span class="tag tag-outline" style="border-radius: 999px; white-space: nowrap; flex: none;">meeting notes → tasks</span>
+          <span class="tag tag-outline" style="border-radius: 999px; white-space: nowrap; flex: none;">portfolio report</span>
+        </div>
+
+        <div data-reveal style="margin-top: 40px;">
+          <div style="font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sk-muted); margin-bottom: 14px;">also built</div>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 14px;">
+            <div style="position: relative; border: 1px solid var(--color-divider); border-radius: 20px; padding: 20px; background: color-mix(in srgb, var(--color-text) 4%, transparent); transition: background 0.35s ease, transform 0.35s cubic-bezier(.2,.7,.2,1), box-shadow 0.35s ease;" data-h="h12">
+              <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 8px;">
+                <div style="font-family: var(--font-heading); font-size: 20px;">upchaar ai</div>
+                <span class="tag tag-outline" style="border-radius: 999px; white-space: nowrap; flex: none;">1st place</span>
+              </div>
+              <div style="font-size: 14px; line-height: 1.5; color: var(--sk-soft);">an ai pharmacy vending concept for rural healthcare access. led a 4-person team at hack-wise, iim indore.</div>
+            </div>
+            <a href="https://playsonari.vercel.app/" target="_blank" rel="noopener" style="position: relative; display: block; text-decoration: none; color: inherit; border: 1px solid var(--color-divider); border-radius: 20px; padding: 20px; background: color-mix(in srgb, var(--color-text) 4%, transparent); transition: background 0.35s ease, transform 0.35s cubic-bezier(.2,.7,.2,1), box-shadow 0.35s ease;" data-h="h13">
+              <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 8px;">
+                <div style="font-family: var(--font-heading); font-size: 20px;">sonari</div>
+                <span class="tag tag-outline" style="border-radius: 999px; white-space: nowrap; flex: none;">live ↗</span>
+              </div>
+              <div style="font-size: 14px; line-height: 1.5; color: var(--sk-soft);">a browser instrument you play with your hands in the air. webcam hand-tracking drives a synth — right hand melody, left hand chords, nothing leaves your device.</div>
+            </a>
+            <a href="https://colorpour.netlify.app/" target="_blank" rel="noopener" style="position: relative; display: block; text-decoration: none; color: inherit; border: 1px solid var(--color-divider); border-radius: 20px; padding: 20px; background: color-mix(in srgb, var(--color-text) 4%, transparent); transition: background 0.35s ease, transform 0.35s cubic-bezier(.2,.7,.2,1), box-shadow 0.35s ease;" data-h="h14">
+              <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 8px;">
+                <div style="font-family: var(--font-heading); font-size: 20px;">colorpour.io</div>
+                <span class="tag tag-outline" style="border-radius: 999px; white-space: nowrap; flex: none;">live ↗</span>
+              </div>
+              <div style="font-size: 14px; line-height: 1.5; color: var(--sk-soft);">a liquid-sort puzzle game. every board is generated solvable, with undo and a hint that always shows a winning move.</div>
+            </a>
+          </div>
+          <div style="font-size: 13px; color: var(--sk-muted); margin-top: 14px;">sonari and colorpour are weekend builds — shipped for fun, both live.</div>
+        </div>
+      </div>
+
+      <div data-reveal style="position: sticky; top: 96px;">
+        <div data-carousel style="position: relative;">
+          <div data-carousel-track style="display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; padding-bottom: 2px;">
+            <figure data-slide style="flex: 0 0 100%; scroll-snap-align: center; margin: 0; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; padding: 10px;">
+              <img src="assets/clarity-shot.png" alt="Clarity's client grid: expectations, live activity and reply counts per account" style="width: 100%; height: auto; display: block; border-radius: 14px;">
+            </figure>
+            <figure data-slide style="flex: 0 0 100%; scroll-snap-align: center; margin: 0; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; padding: 10px;">
+              <img src="assets/clarity-report.png" alt="Clarity's full-book report: churn risk ranked from computed signals" style="width: 100%; height: auto; display: block; border-radius: 14px;">
+            </figure>
+            <figure data-slide style="flex: 0 0 100%; scroll-snap-align: center; margin: 0; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; padding: 10px;">
+              <img src="assets/clarity-client.png" alt="One account's diagnosis: usage, replies, health and root causes" style="width: 100%; height: auto; display: block; border-radius: 14px;">
+            </figure>
+          </div>
+
+          <button type="button" data-carousel-prev aria-label="Previous screenshot" style="position: absolute; top: 50%; left: 10px; transform: translateY(-50%); width: 42px; height: 42px; border-radius: 999px; border: 1px solid var(--color-divider); background: var(--color-bg); color: var(--color-text); font-size: 18px; line-height: 1; cursor: pointer; display: grid; place-items: center; box-shadow: var(--shadow-md); transition: background 0.25s ease;" data-h="h15">‹</button>
+          <button type="button" data-carousel-next aria-label="Next screenshot" style="position: absolute; top: 50%; right: 10px; transform: translateY(-50%); width: 42px; height: 42px; border-radius: 999px; border: 1px solid var(--color-divider); background: var(--color-bg); color: var(--color-text); font-size: 18px; line-height: 1; cursor: pointer; display: grid; place-items: center; box-shadow: var(--shadow-md); transition: background 0.25s ease;" data-h="h16">›</button>
+        </div>
+
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 14px;">
+          <div data-carousel-caption style="font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sk-muted);">fig. 02 — the client grid</div>
+          <div data-carousel-dots style="display: flex; gap: 7px; flex: none;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pr" data-screen-label="PR" style="max-width: 1220px; margin: 0 auto; padding: 100px clamp(20px, 4vw, 40px) 0;">
+    <div data-reveal style="display: flex; align-items: baseline; gap: 16px; margin-bottom: 44px;">
+      <h6 style="margin: 0; color: var(--sk-kicker);">.public relations</h6>
+      <div style="flex: 1; height: 1px; background: var(--color-divider);"></div>
+    </div>
+
+    <figure data-reveal style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; margin: 0;">
+      <img src="assets/pr-backstage.jpg" alt="Backstage at the fest in a red kurta, briefing a teammate" style="width: 100%; height: auto; display: block;">
+    </figure>
+    <div data-reveal style="font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sk-muted); margin: 12px 0 44px;">fig. 03 — backstage, minutes before doors</div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 56px; align-items: start;">
+      <figure data-reveal style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; margin: 0;">
+        <img src="assets/pr-boardroom.jpg" alt="Saad Khwaja running a speaker session in the IIIT Nagpur boardroom" style="width: 100%; height: auto; display: block;">
+      </figure>
+
+      <div>
+        <h2 data-reveal style="font-size: clamp(38px, 4.6vw, 58px); line-height: 1; letter-spacing: -0.03em; margin: 0 0 22px; text-transform: lowercase;">public relations secretary,<br>IIIT Nagpur.</h2>
+        <p data-reveal style="font-size: 17px; line-height: 1.55; color: var(--sk-body); max-width: 56ch;">i owned public relations for IIIT Nagpur as an institute, not for one event: the press and brand voice, the sponsor pipeline, the marketing, the speaker lineups and the social channels.</p>
+
+        <div data-reveal style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; margin-top: 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));">
+          <div style="padding: 20px 22px; border-right: 1px solid var(--color-divider); border-bottom: 1px solid var(--color-divider);">
+            <div style="font-family: var(--font-heading); font-size: 40px; line-height: 1; letter-spacing: -0.03em;">2×</div>
+            <div style="font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sk-muted); margin-top: 6px;">participation at tantrafiesta'25</div>
+          </div>
+          <div style="padding: 20px 22px; border-bottom: 1px solid var(--color-divider);">
+            <div style="font-family: var(--font-heading); font-size: 40px; line-height: 1; letter-spacing: -0.03em;">33</div>
+            <div style="font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sk-muted); margin-top: 6px;">countries represented</div>
+          </div>
+          <div style="padding: 20px 22px; border-right: 1px solid var(--color-divider);">
+            <div style="font-family: var(--font-heading); font-size: 40px; line-height: 1; letter-spacing: -0.03em;">₹20L</div>
+            <div style="font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sk-muted); margin-top: 6px;">cash sponsorships closed</div>
+          </div>
+          <div style="padding: 20px 22px;">
+            <div style="font-family: var(--font-heading); font-size: 40px; line-height: 1; letter-spacing: -0.03em;">₹40L+</div>
+            <div style="font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sk-muted); margin-top: 6px;">in-kind, on top</div>
+          </div>
+        </div>
+
+        <div data-reveal style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 14px; margin-top: 26px;">
+          <div style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; padding: 20px 22px; transition: background 0.35s ease, transform 0.35s cubic-bezier(.2,.7,.2,1), box-shadow 0.35s ease;" data-h="h17">
+            <div style="font-family: var(--font-heading); font-size: 19px; margin-bottom: 6px;">under 25 summit at campus</div>
+            <div style="font-size: 14px; color: var(--sk-soft);">brought the summit — powered by zerodha — onto the iiitn campus.</div>
+          </div>
+          <div style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; padding: 20px 22px; transition: background 0.35s ease, transform 0.35s cubic-bezier(.2,.7,.2,1), box-shadow 0.35s ease;" data-h="h18">
+            <div style="font-family: var(--font-heading); font-size: 19px; margin-bottom: 6px;">speakers &amp; guest lectures</div>
+            <div style="font-size: 14px; color: var(--sk-soft);">sourced and booked the speaker lineup across the fest calendar.</div>
+          </div>
+          <div style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; padding: 20px 22px; transition: background 0.35s ease, transform 0.35s cubic-bezier(.2,.7,.2,1), box-shadow 0.35s ease;" data-h="h19">
+            <div style="font-family: var(--font-heading); font-size: 19px; margin-bottom: 6px;">press &amp; media relations</div>
+            <div style="font-size: 14px; color: var(--sk-soft);">the institute’s outward voice — coverage, releases and press contact across the year.</div>
+          </div>
+          <div style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; padding: 20px 22px; transition: background 0.35s ease, transform 0.35s cubic-bezier(.2,.7,.2,1), box-shadow 0.35s ease;" data-h="h20">
+            <div style="font-family: var(--font-heading); font-size: 19px; margin-bottom: 6px;">sponsors, stalls &amp; social</div>
+            <div style="font-size: 14px; color: var(--sk-soft);">sponsor pipeline, stall operations and the campaign reach behind them.</div>
+          </div>
+        </div>
+
+        <div data-reveal style="font-size: 12px; color: var(--sk-muted); margin-top: 20px; letter-spacing: 0.02em;">tantrafiesta'25 · 10–11 october 2025 · 31 events · theme: “dark matter eclipse: exploring the unexplored”</div>
+      </div>
+    </div>
+
+    <div data-reveal style="margin-top: 56px; overflow: hidden;">
+      <div style="display: flex; width: max-content; animation: sk-photoscroll 56s linear infinite;" data-h="h21">
+        <figure style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h22">
+          <img src="assets/pr-badge.jpg" alt="Wearing the TantraFiesta PR Secretary badge" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h23">
+          <img src="assets/pr-boardroom.jpg" alt="Hosting a speaker session in the IIIT Nagpur boardroom" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h24">
+          <img src="assets/pr-under25.jpg" alt="Under 25 Summit at Campus stage at IIIT Nagpur" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h25">
+          <img src="assets/pr-civic.jpg" alt="On site during the fest" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h26">
+          <img src="assets/pr-mic-night.jpg" alt="On the mic at a night event" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h27">
+          <img src="assets/pr-corridor.jpg" alt="Walking a guest through campus" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h28">
+          <img src="assets/pr-backstage.jpg" alt="Backstage before doors" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h29" aria-hidden="true">
+          <img src="assets/pr-badge.jpg" alt="" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h30" aria-hidden="true">
+          <img src="assets/pr-boardroom.jpg" alt="" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h31" aria-hidden="true">
+          <img src="assets/pr-under25.jpg" alt="" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h32" aria-hidden="true">
+          <img src="assets/pr-civic.jpg" alt="" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h33" aria-hidden="true">
+          <img src="assets/pr-mic-night.jpg" alt="" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h34" aria-hidden="true">
+          <img src="assets/pr-corridor.jpg" alt="" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h35" aria-hidden="true">
+          <img src="assets/pr-backstage.jpg" alt="" style="height: 100%; width: auto; display: block;">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="debate" data-screen-label="Debate" style="margin: 108px clamp(14px, 3vw, 28px) 0; background: var(--sk-field-bg); color: var(--color-neutral-100); padding: 88px 0; border-radius: 34px;">
+    <div style="max-width: 1220px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px);">
+      <div data-reveal style="display: flex; align-items: baseline; gap: 16px; margin-bottom: 44px;">
+        <h6 style="margin: 0; color: var(--color-accent-300);">.the debate corner</h6>
+        <div style="flex: 1; height: 1px; background: color-mix(in srgb, var(--color-neutral-100) 26%, transparent);"></div>
+      </div>
+
+      <figure data-reveal style="position: relative; border: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent); border-radius: 22px; overflow: hidden; margin: 0 0 44px;">
+        <img src="assets/debate-opposition.jpg" alt="On the opposition bench" style="width: 100%; height: auto; display: block;">
+      </figure>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 56px; align-items: start;">
+        <figure data-reveal style="position: relative; border: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent); border-radius: 22px; overflow: hidden; margin: 0;">
+          <img src="assets/speak-for-india.jpg" alt="Speaking at Speak for India, Maharashtra Edition" style="width: 100%; height: auto; display: block;">
+        </figure>
+
+        <div>
+          <h2 data-reveal style="font-size: clamp(34px, 4.4vw, 54px); line-height: 1.02; letter-spacing: -0.03em; margin: 0 0 22px; text-transform: lowercase;">six years of making the case.</h2>
+          <p data-reveal style="font-size: 17px; line-height: 1.55; color: color-mix(in srgb, var(--color-neutral-100) 78%, transparent); max-width: 52ch;">debate is where i learned the job i do now: find the real point of contention, build the argument that survives contact, and say it to a room that has not decided yet.</p>
+
+          <div data-reveal style="display: flex; flex-direction: column; margin-top: 30px; border-top: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent);">
+            <div style="display: flex; gap: 20px; padding: 18px 0; border-bottom: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent);">
+              <div style="font-family: var(--font-heading); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-accent-300); width: 108px; flex: none; padding-top: 5px;">runner-up</div>
+              <div><div style="font-family: var(--font-heading); font-size: 24px; line-height: 1.15;">CRMD Oxford Style Debate</div></div>
+            </div>
+            <div style="display: flex; gap: 20px; padding: 18px 0; border-bottom: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent);">
+              <div style="font-family: var(--font-heading); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-accent-300); width: 108px; flex: none; padding-top: 5px;">2× semifinalist</div>
+              <div><div style="font-family: var(--font-heading); font-size: 24px; line-height: 1.15;">Speak for India</div><div style="font-size: 13px; color: color-mix(in srgb, var(--color-neutral-100) 62%, transparent);">maharashtra edition · a federal bank csr initiative with the times of india</div></div>
+            </div>
+            <div style="display: flex; gap: 20px; padding: 18px 0; border-bottom: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent);">
+              <div style="font-family: var(--font-heading); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-accent-300); width: 108px; flex: none; padding-top: 5px;">captain</div>
+              <div><div style="font-family: var(--font-heading); font-size: 24px; line-height: 1.15;">debate team, IIIT Nagpur</div></div>
+            </div>
+            <div style="display: flex; gap: 20px; padding: 18px 0; border-bottom: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent);">
+              <div style="font-family: var(--font-heading); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-accent-300); width: 108px; flex: none; padding-top: 5px;">winner</div>
+              <div><div style="font-family: var(--font-heading); font-size: 24px; line-height: 1.15;">BIZCON boardroom simulation</div></div>
+            </div>
+            <div style="display: flex; gap: 20px; padding: 18px 0; border-bottom: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent);">
+              <div style="font-family: var(--font-heading); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-accent-300); width: 108px; flex: none; padding-top: 5px;">winner</div>
+              <div><div style="font-family: var(--font-heading); font-size: 24px; line-height: 1.15;">multiple regional &amp; national debates and muns</div></div>
+            </div>
+            <div style="padding: 18px 0; font-size: 15px; color: color-mix(in srgb, var(--color-neutral-100) 62%, transparent);">…and many more.</div>
+          </div>
+        </div>
+      </div>
+
+      <div data-reveal style="margin-top: 52px; overflow: hidden;">
+        <div style="display: flex; width: max-content; animation: sk-photoscroll 60s linear infinite;" data-h="h36">
+        <figure style="position: relative; border: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h37">
+          <img src="assets/speak-for-india.jpg" alt="Speaking at Speak for India, Maharashtra Edition" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h38">
+          <img src="assets/debate-trophy.jpg" alt="Receiving a trophy on stage" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h39">
+          <img src="assets/debate-podium-vertical.jpg" alt="At the podium mid-speech" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h40">
+          <img src="assets/mun-seated.jpg" alt="In session at a MUN" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h41">
+          <img src="assets/debate-classroom.jpg" alt="Speaking from a lectern" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h42">
+          <img src="assets/talk-bookstore.jpg" alt="Speaking to a small room" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h43">
+          <img src="assets/debate-opposition.jpg" alt="On the opposition bench" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h44" aria-hidden="true">
+          <img src="assets/speak-for-india.jpg" alt="" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h45" aria-hidden="true">
+          <img src="assets/debate-trophy.jpg" alt="" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h46" aria-hidden="true">
+          <img src="assets/debate-podium-vertical.jpg" alt="" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h47" aria-hidden="true">
+          <img src="assets/mun-seated.jpg" alt="" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h48" aria-hidden="true">
+          <img src="assets/debate-classroom.jpg" alt="" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h49" aria-hidden="true">
+          <img src="assets/talk-bookstore.jpg" alt="" style="height: 100%; width: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid color-mix(in srgb, var(--color-neutral-100) 26%, transparent); border-radius: 22px; overflow: hidden; height: 320px; flex: none; margin: 0 14px 0 0; transition: transform 0.45s cubic-bezier(.2,.7,.2,1);" data-h="h50" aria-hidden="true">
+          <img src="assets/debate-opposition.jpg" alt="" style="height: 100%; width: auto; display: block;">
+        </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <sc-if value="{{ showOutside }}" hint-placeholder-val="{{ true }}">
+    <section data-screen-label="Outside" style="max-width: 1220px; margin: 0 auto; padding: 100px clamp(20px, 4vw, 40px) 0;">
+      <div data-reveal style="display: flex; align-items: baseline; gap: 16px; margin-bottom: 44px;">
+        <h6 style="margin: 0; color: var(--sk-kicker);">.off the clock</h6>
+        <div style="flex: 1; height: 1px; background: var(--color-divider);"></div>
+      </div>
+      <div data-reveal style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 20px; align-items: start;">
+        <figure style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; margin: 0;">
+          <img src="assets/travel-fort.jpg" alt="At a fort at sunset" style="width: 100%; height: auto; display: block;">
+        </figure>
+        <figure style="position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; margin: 0;">
+          <img src="assets/travel-marine-drive.jpg" alt="Sitting on the sea wall at Marine Drive" style="width: 100%; height: auto; display: block;">
+        </figure>
+        <figure style="grid-column: 1 / -1; order: -1; position: relative; border: 1px solid var(--color-divider); border-radius: 22px; overflow: hidden; margin: 0 0 4px; display: flex; justify-content: center; background: var(--color-surface);">
+          <video src="assets/travel-clip.mp4" autoplay muted loop playsinline disablepictureinpicture style="max-height: 620px; max-width: 100%; width: auto; height: auto; display: block;"></video>
+        </figure>
+      </div>
+      <div data-reveal style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 32px; margin-top: 40px; align-items: start;">
+        <p style="font-size: 17px; line-height: 1.55; color: var(--sk-body); margin: 0;">i swim, i run marathons and i play chess. i am also a massive physics nerd. most of what i know about persuasion i learned somewhere that was not a classroom.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px;">
+          <span class="tag tag-outline" style="border-radius: 999px; white-space: nowrap; flex: none;">swimming</span>
+          <span class="tag tag-outline" style="border-radius: 999px; white-space: nowrap; flex: none;">marathons</span>
+          <span class="tag tag-outline" style="border-radius: 999px; white-space: nowrap; flex: none;">chess</span>
+          <span class="tag tag-outline" style="border-radius: 999px; white-space: nowrap; flex: none;">physics</span>
+          <span class="tag tag-outline" style="border-radius: 999px; white-space: nowrap; flex: none;">travel</span>
+        </div>
+      </div>
+    </section>
+  </sc-if>
+
+  <footer id="contact" data-screen-label="Contact" style="margin: 108px clamp(14px, 3vw, 28px) 40px; background: var(--sk-field-bg); color: var(--color-neutral-100); padding: 84px 0 44px; border-radius: 34px;">
+    <div style="max-width: 1220px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px);">
+      <h2 data-reveal style="font-size: clamp(44px, 6.5vw, 88px); line-height: 0.95; letter-spacing: -0.035em; margin: 0 0 28px; text-transform: lowercase;">looking for someone<br>who can build it <em style="font-style: normal; color: var(--color-accent-300);">and</em> sell it.</h2>
+      <div data-reveal style="display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 64px;">
+        <a href="https://www.linkedin.com/in/saad267/" target="_blank" rel="noopener" class="btn btn-primary" style="border-radius: 999px; white-space: nowrap; flex: none;">linkedin</a>
+        <a href="https://github.com/khwajasaad267" target="_blank" rel="noopener" class="btn btn-secondary" style="border-radius: 999px; color: var(--color-neutral-100); border-color: color-mix(in srgb, var(--color-neutral-100) 40%, transparent); white-space: nowrap; flex: none;">github</a>
+        <a href="mailto:khwajasaad267@gmail.com" class="btn btn-secondary" style="border-radius: 999px; color: var(--color-neutral-100); border-color: color-mix(in srgb, var(--color-neutral-100) 40%,transparent); white-space: nowrap; flex: none;">email me</a>
+        <a href="tel:+919112860473" class="btn btn-secondary" style="border-radius: 999px; color: var(--color-neutral-100); border-color: color-mix(in srgb, var(--color-neutral-100) 40%, transparent); white-space: nowrap; flex: none;">+91 91128 60473</a>
+        <a href="assets/saad-khwaja-resume.pdf" target="_blank" rel="noopener" class="btn btn-secondary" style="border-radius: 999px; color: var(--color-neutral-100); border-color: color-mix(in srgb, var(--color-neutral-100) 40%, transparent); white-space: nowrap; flex: none;">resume ↗</a>
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 20px; flex-wrap: wrap; padding-top: 22px; border-top: 1px solid color-mix(in srgb, var(--color-neutral-100) 24%, transparent); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: color-mix(in srgb, var(--color-neutral-100) 60%, transparent);">
+        <span>.saad — saad khwaja</span>
+        <span>navi mumbai, india · iiit nagpur</span>
+      </div>
+    </div>
+  </footer>
+</div>
+<script>
+(function(){
+  var self = {};
+  function boot(){
+
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const root = document;
+    const nodes = Array.from(root.querySelectorAll("[data-reveal]"));
+
+    if (reduce) {
+      nodes.forEach((n) => { n.style.opacity = "1"; n.style.transform = "none"; });
+      root.querySelectorAll("[style*='sk-marquee']").forEach((n) => { n.style.animation = "none"; });
+      return;
+    }
+
+    nodes.forEach((n) => {
+      n.style.opacity = "0";
+      n.style.transform = "translateY(20px)";
+      n.style.transition = "opacity .75s cubic-bezier(.2,.7,.2,1), transform .75s cubic-bezier(.2,.7,.2,1)";
+    });
+
+    const show = (n, delay) => {
+      setTimeout(() => { n.style.opacity = "1"; n.style.transform = "none"; }, delay);
+    };
+
+    const io = new IntersectionObserver((entries) => {
+      const hits = entries.filter((e) => e.isIntersecting);
+      hits.forEach((e, i) => {
+        show(e.target, i * 90);
+        io.unobserve(e.target);
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+
+    nodes.forEach((n) => io.observe(n));
+    self._io = io;
+    self._fallback = setTimeout(() => nodes.forEach((n) => show(n, 0)), 2600);
+
+    const shell = root.querySelector("[data-sk-root]");
+    const toggle = root.querySelector("[data-theme-toggle]");
+    if (shell && toggle) {
+      let saved = null;
+      try { saved = localStorage.getItem("sk-theme"); } catch (e) {}
+      const apply = (mode) => {
+        if (mode === "light") shell.removeAttribute("data-theme");
+        else shell.setAttribute("data-theme", "dark");
+        toggle.textContent = mode === "light" ? "dark" : "light";
+      };
+      apply(saved === "light" ? "light" : "dark");
+      toggle.addEventListener("click", () => {
+        const next = shell.hasAttribute("data-theme") ? "light" : "dark";
+        apply(next);
+        try { localStorage.setItem("sk-theme", next); } catch (e) {}
+      });
+    }
+
+    const vid = root.querySelector("video");
+    if (vid) {
+      vid.muted = true;
+      vid.volume = 0;
+      vid.setAttribute("muted", "");
+      vid.loop = true;
+      const keepPlaying = () => { vid.muted = true; vid.play().catch(() => {}); };
+      vid.addEventListener("pause", keepPlaying);
+      vid.addEventListener("ended", keepPlaying);
+      vid.addEventListener("volumechange", () => { if (!vid.muted) vid.muted = true; });
+      document.addEventListener("visibilitychange", () => { if (!document.hidden) keepPlaying(); });
+      keepPlaying();
+      self._vidTimer = setInterval(() => { if (vid.paused) keepPlaying(); }, 4000);
+    }
+
+    const car = root.querySelector("[data-carousel]");
+    if (car) {
+      const track = car.querySelector("[data-carousel-track]");
+      const slides = Array.from(track.querySelectorAll("[data-slide]"));
+      const dotsBox = root.querySelector("[data-carousel-dots]");
+      const caption = root.querySelector("[data-carousel-caption]");
+      const labels = [
+        "fig. 02 — the client grid",
+        "fig. 03 — the full-book report, ranked by computed churn risk",
+        "fig. 04 — one account: metrics computed, narrative on top"
+      ];
+      const dots = slides.map((_, i) => {
+        const d = document.createElement("button");
+        d.type = "button";
+        d.setAttribute("aria-label", "Screenshot " + (i + 1));
+        d.style.cssText = "width:7px;height:7px;border:0;border-radius:999px;cursor:pointer;background:var(--color-divider);transition:background .25s ease,transform .25s ease";
+        d.addEventListener("click", () => go(i));
+        dotsBox.appendChild(d);
+        return d;
+      });
+      let at = 0;
+      const paint = () => {
+        dots.forEach((d, i) => {
+          d.style.background = i === at ? "var(--color-accent)" : "var(--color-divider)";
+          d.style.transform = i === at ? "scale(1.5)" : "none";
+        });
+        if (caption) caption.textContent = labels[at] || "";
+      };
+      const go = (i) => {
+        at = Math.max(0, Math.min(slides.length - 1, i));
+        track.scrollTo({ left: slides[at].offsetLeft - track.offsetLeft, behavior: "smooth" });
+        paint();
+      };
+      car.querySelector("[data-carousel-prev]").addEventListener("click", () => go(at - 1));
+      car.querySelector("[data-carousel-next]").addEventListener("click", () => go(at + 1));
+      track.addEventListener("scroll", () => {
+        clearTimeout(self._carT);
+        self._carT = setTimeout(() => {
+          const x = track.scrollLeft + track.clientWidth / 2;
+          let best = 0, bestD = Infinity;
+          slides.forEach((sl, i) => {
+            const c = sl.offsetLeft - track.offsetLeft + sl.offsetWidth / 2;
+            if (Math.abs(c - x) < bestD) { bestD = Math.abs(c - x); best = i; }
+          });
+          if (best !== at) { at = best; paint(); }
+        }, 90);
+      });
+      paint();
+    }
+
+    const cyc = root.querySelector("[data-cycle]");
+    if (cyc) {
+      const words = ["ai products", "go-to-market", "outbound systems", "public relations", "team leadership"];
+      let i = 0;
+      self._cycle = setInterval(() => {
+        cyc.style.opacity = "0";
+        setTimeout(() => {
+          i = (i + 1) % words.length;
+          cyc.textContent = words[i];
+          cyc.style.opacity = "1";
+        }, 300);
+      }, 2400);
+    }
+
+    self._counted = new WeakSet();
+    const counters = Array.from(root.querySelectorAll("[data-count]"));
+    const cio = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting || self._counted.has(e.target)) return;
+        self._counted.add(e.target);
+        const target = parseInt(e.target.getAttribute("data-count"), 10);
+        const dur = 1100;
+        const t0 = performance.now();
+        const tick = (t) => {
+          const p = Math.min(1, (t - t0) / dur);
+          const eased = 1 - Math.pow(1 - p, 3);
+          e.target.textContent = String(Math.round(target * eased));
+          if (p < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+        cio.unobserve(e.target);
+      });
+    }, { threshold: 0.4 });
+    counters.forEach((n) => cio.observe(n));
+    self._cio = cio;
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+})();
+</script>
+</body>
+</html>
